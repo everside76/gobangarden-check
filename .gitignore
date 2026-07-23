@@ -1,0 +1,16 @@
+# 로컬 미리보기/세션 설정 (배포에 불필요)
+.claude/
+
+# OS / 임시 파일
+.DS_Store
+Thumbs.db
+*.tmp
+~$*
+
+# 내부 원본 체크리스트(엑셀) — 공개 배포에 불필요, 내부 운영 정보 포함
+*.xlsx
+
+# 디자인 원본(한글 파일명) — 앱은 assets/garden-*.png 영문 사본을 사용
+assets/고반가든_가로_로고.png
+assets/고반가든_인장_심볼.png
+assets/고반가든_타이포.png
